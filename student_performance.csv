@@ -1,6 +1,6 @@
 student_id,campus,gender,internet,part_time_job,study_hours,absences,sleep_hours,travel_km,monthly_spend,internal_marks,final_score,result
 S001,Chitwan,Male,No,Yes,13.4,2,8.2,1.7,12000,25,57,Pass
-S002,Butwal,Male,No,Yes,9.3,8,6.6,1.9,6800,16,39,Fail
+S002,Butwal,Male,No,Yes,9.3,8,6.6,1.9,6800,16,39
 S003,Pokhara,Female,No,No,9.6,0,5.8,2.8,4900,27,55,Pass
 S004,Butwal,Male,Yes,No,15.0,9,6.2,1.3,11800,13,36,Fail
 S005,Kathmandu,Male,Yes,No,11.4,4,7.8,1.6,5200,17,51,Pass
@@ -12,7 +12,7 @@ S010,Pokhara,Male,Yes,No,15.7,1,8.3,8.0,10700,23,71,Pass
 S011,Pokhara,Male,Yes,Yes,15.8,9,6.7,2.3,9600,17,46,Pass
 S012,Kathmandu,Female,No,No,26.0,2,7.0,1.6,5600,23,77,Pass
 S013,Pokhara,Male,Yes,Yes,7.9,7,9.2,3.1,19900,15,43,Pass
-S014,Kathmandu,Male,Yes,No,17.4,2,7.5,1.6,5400,25,71,Pass
+S014,Kathmandu,Male,Yes,No,17.4,2,7.5,1.6,25,71,Pass
 S015,Pokhara,Male,No,No,14.3,14,6.0,5.1,12600,15,27,Fail
 S016,Pokhara,Male,Yes,No,10.7,2,7.5,8.1,6800,21,62,Pass
 S017,Pokhara,Male,No,No,14.3,2,6.5,9.0,12600,20,54,Pass
@@ -28,7 +28,7 @@ S026,Kathmandu,Male,Yes,No,14.4,0,6.9,9.8,7900,27,62,Pass
 S027,Chitwan,Female,Yes,No,20.6,1,7.0,10.5,6400,22,72,Pass
 S028,Kathmandu,Female,No,No,13.6,5,8.1,5.3,7600,17,48,Pass
 S029,Chitwan,Female,Yes,No,17.2,8,7.6,2.0,5600,22,53,Pass
-S030,Pokhara,Female,Yes,No,7.8,5,7.1,8.7,10800,21,46,Pass
+S030,Pokhara,Female,Yes,No,7.8,5,7.1,8.7,,21,46,Pass
 S031,Kathmandu,Male,Yes,No,20.0,3,7.8,11.1,12500,29,72,Pass
 S032,Butwal,Male,No,Yes,15.3,9,6.8,1.2,20300,18,42,Pass
 S033,Pokhara,Male,No,No,14.5,0,7.8,12.2,11900,29,81,Pass
@@ -36,14 +36,13 @@ S034,Kathmandu,Female,Yes,No,16.0,6,7.2,2.1,10800,13,47,Pass
 S035,Kathmandu,Male,Yes,No,15.9,1,5.6,5.1,10300,19,59,Pass
 S036,Pokhara,Female,No,Yes,14.0,6,7.5,5.4,23000,27,55,Pass
 S037,Butwal,Male,No,No,9.0,3,7.2,4.3,9500,18,46,Pass
-S038,Chitwan,Male,Yes,Yes,11.9,3,6.8,4.2,3900,25,66,Pass
+S038,Chitwan,Male,Yes,11.9,3,6.8,4.2,3900,25,66,Pass
 S039,Kathmandu,Female,Yes,No,20.1,6,6.0,4.3,8800,28,69,Pass
 S040,Chitwan,Female,Yes,Yes,3.2,8,7.2,2.1,4400,7,14,Fail
 S041,Chitwan,Female,Yes,No,14.7,7,7.6,12.0,10300,24,57,Pass
 S042,Kathmandu,Male,No,Yes,8.5,4,6.3,9.2,7700,20,44,Pass
 S043,Pokhara,Male,Yes,No,8.8,14,6.0,2.0,8000,8,19,Fail
-S044,Butwal,Male,Yes,No,21.5,1,6.7,2.2,9000,21,74,Pass
-S045,Pokhara,Female,No,Yes,8.1,3,6.6,0.7,20900,21,55,Pass
+S044,Butwal,Yes,No,21.5,1,6.7,2.2,9000,21,74,Pass
 S046,Kathmandu,Male,No,No,6.8,3,6.5,7.7,18000,15,39,Fail
 S047,Butwal,Male,No,No,13.4,5,7.6,1.2,7800,11,41,Pass
 S048,Kathmandu,Female,Yes,No,13.5,7,6.4,1.3,16600,16,44,Pass
